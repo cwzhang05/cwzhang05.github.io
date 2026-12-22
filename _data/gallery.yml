@@ -1,0 +1,6 @@
+# Photos on /gallery/, in this order.
+# 1. Upload the photo to assets/img/gallery/ (.jpg, .jpeg or .png, lower-case ending).
+# 2. Add two lines here. Photos without an entry still show, at the end and without a caption.
+#
+# - file: ski.jpg
+#   caption: Skiing in Vermont

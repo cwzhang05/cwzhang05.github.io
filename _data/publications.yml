@@ -1,0 +1,16 @@
+# Papers shown on /publications/, in this order.
+# Under links, add any of: paper, arXiv, code, slides, video, poster. Each shows as [name].
+
+- title: "PAED: Physics-Anchored and Emotion Disentangled Memory Diffusion for Talking Face Generation"
+  authors: "Xingchu Zhang, **Chuwen Zhang**\\*, Rui Mao, and Zehao Deng"
+  venue: Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD)
+  year: 2026
+  links:
+    paper: https://doi.org/10.1007/978-981-92-1300-9_18
+
+- title: "Generating Missing Modalities: A Conditional Diffusion and Transformer Approach for Emotion Recognition"
+  authors: "He Yu\\*, **Chuwen Zhang**\\*"
+  venue: International Conference on Artificial Intelligence, Mechanical Materials, Energy and Environment (AIMMEE)
+  year: 2025
+  links:
+    paper: https://doi.org/10.56028/aetr.15.1.1238.2025
