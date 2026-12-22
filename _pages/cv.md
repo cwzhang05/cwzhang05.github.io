@@ -3,7 +3,7 @@ layout: page
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 5
+nav_order: 3
 ---
 
 {% assign cv_url = '/assets/pdf/CV_Chuwen Zhang.pdf' | relative_url | replace: ' ', '%20' %}

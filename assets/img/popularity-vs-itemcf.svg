@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" font-family="Roboto, Segoe UI, Arial, sans-serif"><rect width="480" height="270" fill="#fff"/>
+<text x="24" y="32" font-size="15" fill="#191919">Recall@20 by known items per user</text>
+<rect x="24" y="49" width="16" height="3" rx="1.5" fill="#257de0"/><text x="46" y="55" font-size="12.5" fill="#666">ItemCF</text>
+<rect x="113.6" y="49" width="16" height="3" rx="1.5" fill="#f47230"/><text x="135.6" y="55" font-size="12.5" fill="#666">All-time popularity</text>
+<rect x="289.0" y="49" width="16" height="3" rx="1.5" fill="#00b894"/><text x="311.0" y="55" font-size="12.5" fill="#666">Recent popularity</text>
+<text x="24" y="86" font-size="14" fill="#191919">Yelp</text><line x1="24" x2="228" y1="232" y2="232" stroke="#c2c2c2"/>
+<line x1="32.0" x2="220.0" y1="193.1" y2="193.1" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<line x1="32.0" x2="220.0" y1="200.1" y2="200.1" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="32.0,176.0 73.8,157.4 115.6,143.9 220.0,115.7"/>
+<circle cx="32.0" cy="176.0" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="73.8" cy="157.4" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="115.6" cy="143.9" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="220.0" cy="115.7" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="32.0" y="250" font-size="12" text-anchor="middle" fill="#666">1</text>
+<text x="73.8" y="250" font-size="12" text-anchor="middle" fill="#666">3</text>
+<text x="115.6" y="250" font-size="12" text-anchor="middle" fill="#666">5</text>
+<text x="220.0" y="250" font-size="12" text-anchor="middle" fill="#666">10</text>
+<text x="252" y="86" font-size="14" fill="#191919">KuaiRand-27K</text><line x1="252" x2="456" y1="232" y2="232" stroke="#c2c2c2"/>
+<line x1="260.0" x2="448.0" y1="117.8" y2="117.8" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<line x1="260.0" x2="448.0" y1="147.0" y2="147.0" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<polyline fill="none" stroke="#257de0" stroke-width="2" points="260.0,176.0 301.8,157.4 343.6,167.5 448.0,169.7"/>
+<circle cx="260.0" cy="176.0" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="301.8" cy="157.4" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="343.6" cy="167.5" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<circle cx="448.0" cy="169.7" r="4.5" fill="#257de0" stroke="#fff" stroke-width="2"/>
+<text x="260.0" y="250" font-size="12" text-anchor="middle" fill="#666">1</text>
+<text x="301.8" y="250" font-size="12" text-anchor="middle" fill="#666">3</text>
+<text x="343.6" y="250" font-size="12" text-anchor="middle" fill="#666">5</text>
+<text x="448.0" y="250" font-size="12" text-anchor="middle" fill="#666">10</text>
+</svg>
