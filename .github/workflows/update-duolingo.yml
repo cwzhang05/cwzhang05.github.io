@@ -1,0 +1,35 @@
+# Refreshes the French card on /gallery/ once a day.
+# Needs a repository secret named DUOLINGO_USERNAME
+# (Settings > Secrets and variables > Actions > New repository secret).
+name: Update Duolingo progress
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update-duolingo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read progress
+        env:
+          DUOLINGO_USERNAME: ${{ secrets.DUOLINGO_USERNAME }}
+        run: python3 bin/update_duolingo.py
+      - name: Commit and redeploy if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A _data
+          if git diff --staged --quiet; then exit 0; fi
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git commit -m "Update Duolingo progress"
+          git push
+          # A push made with this token does not start other workflows, so start the deploy here.
+          gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"
